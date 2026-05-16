@@ -1,0 +1,4 @@
+type_id,type_code,type_name,movement_character,regression_window,prediction_horizon,dt,max_speed,max_acceleration,max_yaw_rate,max_pitch_rate,k_azimuth,k_elevation,n_azimuth,n_elevation,tracking_sector_azimuth,tracking_sector_elevation
+1,multirotor,Малоразмерный мультироторный БПЛА,Низкая скорость высокая маневренность,5,5,0.1,12,5.0,35,25,0.8,0.8,3.0,3.0,45,35
+2,fixed_wing,БПЛА самолётного типа,Средняя скорость плавное движение,10,10,0.1,35,4.0,20,15,0.6,0.6,3.5,3.5,40,30
+3,high_speed,Скоростной БПЛА или ЛА малого класса,Высокая скорость инерционное движение,15,15,0.1,80,6.0,12,8,0.45,0.45,4.0,4.0,35,25

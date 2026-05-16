@@ -1,0 +1,49 @@
+{
+  "accuracy": 0.9876949534483781,
+  "class_accuracy": {
+    "fixed_wing": 0.9932323830471196,
+    "high_speed": 0.9848009650180941,
+    "multirotor": 0.9846492838780756
+  },
+  "test_rows": 33726,
+  "test_flights": 101,
+  "train_rows": 92184,
+  "train_flights": 406,
+  "confusion_matrix": {
+    "fixed_wing": {
+      "fixed_wing": 11741,
+      "high_speed": 49,
+      "multirotor": 32
+    },
+    "high_speed": {
+      "fixed_wing": 1,
+      "high_speed": 8164,
+      "multirotor": 177
+    },
+    "multirotor": {
+      "fixed_wing": 79,
+      "high_speed": 77,
+      "multirotor": 13406
+    }
+  },
+  "train_class_rows": {
+    "fixed_wing": 30149,
+    "high_speed": 33680,
+    "multirotor": 28355
+  },
+  "test_class_rows": {
+    "fixed_wing": 11821,
+    "high_speed": 8290,
+    "multirotor": 13615
+  },
+  "train_class_flights": {
+    "fixed_wing": 90,
+    "high_speed": 82,
+    "multirotor": 234
+  },
+  "test_class_flights": {
+    "fixed_wing": 22,
+    "high_speed": 20,
+    "multirotor": 59
+  }
+}

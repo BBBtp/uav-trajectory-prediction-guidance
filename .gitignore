@@ -1,0 +1,135 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+.venv_win/
+venv/
+env/
+
+
+# =========================
+# OS and editor files
+# =========================
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+
+# =========================
+# Raw large datasets and archives
+# =========================
+datasets/raw/
+datasets/raw/**/*.zip
+datasets/raw/**/*.7z
+datasets/raw/**/*.tar
+datasets/raw/**/*.tar.gz
+datasets/raw/**/*.ulg
+datasets/raw/**/*.bag
+datasets/raw/**/*.mp4
+datasets/raw/**/*.avi
+datasets/raw/**/*.mov
+
+
+# =========================
+# Generated / processed datasets
+# =========================
+datasets/reference/
+datasets/analysis/
+datasets/processed/
+datasets/interim/
+datasets/cache/
+
+
+# =========================
+# Large dataset-like files anywhere
+# =========================
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+*.ulg
+*.bag
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+
+# =========================
+# Specific generated large files
+# =========================
+datasets/reference/training_features_three_types_xlarge.csv
+datasets/analysis/alfa_processed.zip
+
+
+# =========================
+# Generated exports and temporary simulation outputs
+# =========================
+results/exports/*
+results/simulations/*
+results/cache/
+results/tmp/
+
+!results/exports/.gitkeep
+!results/simulations/.gitkeep
+
+
+# =========================
+# CSV column mappings created by the GUI
+# =========================
+*.mapping.json
+
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+
+# =========================
+# Local config / secrets
+# =========================
+.env
+.env.*
+!.env.example
